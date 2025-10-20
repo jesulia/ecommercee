@@ -1,0 +1,15 @@
+services:
+  backend:
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+
+  frontend-store:
+    volumes:
+      - ./frontend-store:/app
+      - /app/node_modules
+
+  frontend-admin:
+    volumes:
+      - ./frontend-admin:/app
+      - /app/node_modules
